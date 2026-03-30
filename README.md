@@ -1,2 +1,2 @@
 # my-first-project
-just for learning purpose
+Just for learning purpose. My first repository.
